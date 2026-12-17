@@ -2,130 +2,213 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfólio | Kauã Monteiro Muniz</title>
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfólio de Kauã Monteiro Muniz, estudante de Engenharia Mecânica e desenvolvedor Front-end em formação.">
+  <title>Portfólio | Kauã Monteiro Muniz</title>
+  <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <main class="portfolio">
+  <main class="portfolio">
 
-        <header class="profile">
-            <img
-                class="avatar"
-                src="minha-foto.JPEG.jpeg"
-                alt="Foto de Kauã Monteiro Muniz"
-            >
+    <!-- APRESENTAÇÃO -->
+    <header class="profile">
+      <img
+        src="minha-foto.JPEG.jpeg"
+        alt="Foto de Kauã Monteiro Muniz"
+        class="avatar"
+      >
 
-            <h1>Kauã Monteiro Muniz</h1>
+      <h1>Kauã Monteiro Muniz</h1>
 
-            <p class="subtitle">
-                Estudante de Engenharia Mecânica
-                <span class="separator">•</span>
-                Desenvolvedor Front-end em formação
-            </p>
+      <p>Estudante de Engenharia Mecânica • Desenvolvedor Front-end em formação</p>
+      <p>Participante do Programa Trilhas</p>
+    </header>
 
-            <p class="program">Participante do Programa Trilhas</p>
-        </header>
+    <!-- MENU -->
+    <nav class="menu">
+      <button class="nav-button active" data-page="home" onclick="showPage('home')">
+        Início
+      </button>
 
-        <!-- PÁGINA INICIAL -->
-        <section id="home" class="page home">
-            <nav class="menu">
-                <button onclick="showPage('about')">Sobre mim</button>
-                <button onclick="showPage('projects')">Veja meus projetos</button>
+      <button class="nav-button" data-page="about" onclick="showPage('about')">
+        Sobre mim
+      </button>
 
-                <a
-                    class="button"
-                    href="https://drive.google.com/drive/folders/1lHm05HSNpU_4x9JTPtmBYcNcmZL9Zny-?usp=drive_link"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                >
-                    Acesse os meus certificados
-                </a>
-            </nav>
-        </section>
+      <button class="nav-button" data-page="projects" onclick="showPage('projects')">
+        Projetos
+      </button>
 
-        <!-- PÁGINA SOBRE MIM -->
-        <section id="about" class="page hidden">
-            <p class="description">
-                Sou estudante de Engenharia Mecânica e estou iniciando minha
-                jornada no desenvolvimento Front-end por meio do Programa Trilhas.
-                Tenho interesse em tecnologia, criação de interfaces e
-                desenvolvimento de soluções digitais. Meu objetivo é aprender
-                continuamente, desenvolver projetos e crescer profissionalmente
-                na área de tecnologia.
-            </p>
-        </section>
+      <button class="nav-button" data-page="skills" onclick="showPage('skills')">
+        Habilidades
+      </button>
+    </nav>
 
-        <!-- PÁGINA DE PROJETOS -->
-        <section id="projects" class="page hidden">
-            <div class="projects">
+    <!-- INÍCIO -->
+    <section id="home" class="page">
+      <h2>Olá, seja bem-vindo!</h2>
 
-                <article class="project-card">
-                    <div class="project-image image-one"></div>
-                    <a href="https://github.com/kauamm123" target="_blank" rel="noopener noreferrer">
-                        Acessar projeto →
-                    </a>
-                </article>
+      <p>
+        Sou estudante de Engenharia Mecânica pela Universidade Estadual
+        do Maranhão e estou em desenvolvimento na área de tecnologia,
+        com foco em desenvolvimento Front-end.
+      </p>
 
-                <article class="project-card">
-                    <div class="project-image image-two"></div>
-                    <a href="https://github.com/kauamm123" target="_blank" rel="noopener noreferrer">
-                        Acessar projeto →
-                    </a>
-                </article>
+      <p>
+        Neste espaço, apresento minha trajetória, meus conhecimentos
+        e os projetos que venho desenvolvendo durante minha formação.
+      </p>
 
-                <article class="project-card">
-                    <div class="project-image image-three"></div>
-                    <a href="https://github.com/kauamm123" target="_blank" rel="noopener noreferrer">
-                        Acessar projeto →
-                    </a>
-                </article>
+      <div class="socials">
+        <a href="https://www.linkedin.com/in/kau%C3%A3-monteiro-muniz-354462375/"
+           target="_blank" rel="noopener noreferrer">
+          LinkedIn
+        </a>
 
-                <article class="project-card">
-                    <div class="project-image image-four"></div>
-                    <a href="https://github.com/kauamm123" target="_blank" rel="noopener noreferrer">
-                        Acessar projeto →
-                    </a>
-                </article>
+        <a href="https://github.com/kauamm123"
+           target="_blank" rel="noopener noreferrer">
+          GitHub
+        </a>
+      </div>
 
-            </div>
-        </section>
+      <a href="https://drive.google.com/"
+         target="_blank" rel="noopener noreferrer"
+         class="button">
+        Meus certificados
+      </a>
+    </section>
 
-        <!-- REDES SOCIAIS -->
-        <footer class="socials">
-            <a
-                href="https://www.linkedin.com/in/kau%C3%A3-monteiro-muniz-354462375/"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="LinkedIn"
-                title="LinkedIn"
-            >
-                in
-            </a>
+    <!-- SOBRE MIM -->
+    <section id="about" class="page hidden">
+      <h2>Sobre mim</h2>
 
-            <a
-                href="https://github.com/kauamm123"
-                target="_blank"
-                rel="noopener noreferrer"
-                aria-label="GitHub"
-                title="GitHub"
-            >
-                <svg
-                    viewBox="0 0 24 24"
-                    width="24"
-                    height="24"
-                    fill="currentColor"
-                    aria-hidden="true"
-                >
-                    <path d="M12 .9a11.1 11.1 0 0 0-3.51 21.63c.55.1.76-.24.76-.54v-2.1c-3.1.67-3.76-1.32-3.76-1.32-.5-1.28-1.24-1.62-1.24-1.62-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.62 1.22 3.26.93.1-.72.39-1.22.71-1.5-2.48-.28-5.08-1.24-5.08-5.52 0-1.22.44-2.22 1.16-3-.12-.29-.5-1.43.11-2.98 0 0 .95-.3 3.05 1.15a10.6 10.6 0 0 1 5.55 0c2.1-1.45 3.04-1.15 3.04-1.15.61 1.55.23 2.69.12 2.98.72.78 1.15 1.78 1.15 3 0 4.29-2.6 5.24-5.09 5.52.4.35.76 1.02.76 2.06v3.08c0 .3.2.65.77.54A11.1 11.1 0 0 0 12 .9Z"/>
-                </svg>
-            </a>
-        </footer>
+      <p>
+        Meu nome é Kauã Monteiro Muniz e sou graduando em Engenharia
+        Mecânica pela Universidade Estadual do Maranhão (UEMA).
+      </p>
 
-    </main>
+      <p>
+        Tenho interesse em tecnologia, inovação e desenvolvimento
+        de soluções. Ao longo da minha formação acadêmica, venho
+        desenvolvendo experiências relacionadas à engenharia,
+        trabalho em equipe e resolução de problemas.
+      </p>
 
+      <p>
+        Também participo do Programa Trilhas, no qual estou ampliando
+        meus conhecimentos em desenvolvimento Front-end, trabalhando
+        com HTML, CSS e JavaScript.
+      </p>
+
+      <p>
+        Meu objetivo é continuar aprendendo, aprimorando minhas
+        habilidades e construindo projetos que conectem tecnologia,
+        criatividade e conhecimento.
+      </p>
+    </section>
+
+    <!-- PROJETOS -->
+    <section id="projects" class="page hidden">
+      <h2>Meus projetos</h2>
+
+      <p>
+        Conheça alguns dos trabalhos desenvolvidos durante minha
+        jornada de aprendizagem.
+      </p>
+
+      <div class="projects">
+
+        <article class="project-card">
+          <div class="project-image image-one"></div>
+
+          <h3>Formulário de Inscrição</h3>
+
+          <p>
+            Projeto desenvolvido no Desafio 2 do Programa Trilhas,
+            utilizando HTML, CSS e JavaScript. Possui campos de
+            preenchimento e validações para orientar o usuário
+            durante a inscrição.
+          </p>
+
+          <a href="https://github.com/kauamm123/desafio-2-formulario"
+             target="_blank" rel="noopener noreferrer">
+            Ver projeto no GitHub
+          </a>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image image-two"></div>
+
+          <h3>Portfólio Pessoal</h3>
+
+          <p>
+            Site desenvolvido para apresentar minha trajetória,
+            formação, habilidades e projetos. Construído com
+            HTML, CSS e JavaScript.
+          </p>
+
+          <a href="https://github.com/kauamm123"
+             target="_blank" rel="noopener noreferrer">
+            Acessar meu GitHub
+          </a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- HABILIDADES -->
+    <section id="skills" class="page hidden">
+      <h2>Minhas habilidades</h2>
+
+      <p>
+        Conhecimentos que venho desenvolvendo durante minha formação
+        acadêmica e no Programa Trilhas.
+      </p>
+
+      <div class="projects">
+
+        <article class="project-card">
+          <h3>Desenvolvimento Front-end</h3>
+          <p>HTML: estruturação de páginas web.</p>
+          <p>CSS: estilização e organização visual.</p>
+          <p>JavaScript: interatividade e validação de formulários.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Ferramentas</h3>
+          <p>Git: controle de versões.</p>
+          <p>GitHub: publicação e gerenciamento de projetos.</p>
+          <p>Visual Studio Code: ambiente de desenvolvimento.</p>
+        </article>
+
+        <article class="project-card">
+          <h3>Formação acadêmica</h3>
+          <p>Engenharia Mecânica pela UEMA.</p>
+          <p>Conhecimentos em engenharia e resolução de problemas.</p>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- RODAPÉ -->
+    <footer class="socials">
+      <p>© 2026 Kauã Monteiro Muniz</p>
+
+      <a href="https://www.linkedin.com/in/kau%C3%A3-monteiro-muniz-354462375/"
+         target="_blank" rel="noopener noreferrer">
+        LinkedIn
+      </a>
+
+      <a href="https://github.com/kauamm123"
+         target="_blank" rel="noopener noreferrer">
+        GitHub
+      </a>
+    </footer>
+
+  </main>
+
+  <script src="script.js"></script>
 </body>
 </html>
